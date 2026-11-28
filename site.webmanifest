@@ -3,8 +3,8 @@
   "short_name": "RR Leak Pros",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F59E0B",
-  "theme_color": "#27272A",
+  "background_color": "#F7F1E5",
+  "theme_color": "#1F4A38",
   "icons": [
     {
       "src": "/static/favicon/favicon-192x192.png",

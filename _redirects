@@ -1,2 +1,9 @@
-/index.html / 301
-/:path/index.html /:path 301
+# Cloudflare Pages redirects. Directory index URLs resolve natively, so no rewrite rules here.
+# Legacy pages removed because the neighborhood names could not be verified:
+/locations/bluebonnet-hills/ /locations/ 301
+/locations/bluebonnet-hills /locations/ 301
+/locations/old-settlers-ranch/ /locations/ 301
+/locations/old-settlers-ranch /locations/ 301
+# Blog topic replaced (no search demand found); closest remaining post:
+/blog/pinhole-leaks-behind-walls-round-rock/ /blog/copper-pinhole-leaks-round-rock/ 301
+/blog/pinhole-leaks-behind-walls-round-rock /blog/copper-pinhole-leaks-round-rock/ 301
